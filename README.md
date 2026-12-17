@@ -8,3 +8,5 @@ ratio, a sea-salt grind cue, an 18-hour fridge steep, 1:1 dilution, and the
 no-squeeze secret that keeps bitterness out of the cup.
 
 Run: `python3 main.py`
+
+Entry for [make.fun bounty](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f).
